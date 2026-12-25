@@ -36,7 +36,7 @@ h1,h2,h3,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}h1,h2,h3{line-height:1
 /* bảng: video + trạm */
 .bang{background:var(--bang);color:#eaf3f1;padding:22px 0 18px;overflow:auto}
 .luoi{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:26px}
-.man{position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
+.man{position:relative;aspect-ratio:9/16;width:min(430px,100%,max(240px,calc((100dvh - 180px)*9/16)));margin-inline:auto;background:#000;border-radius:10px;overflow:hidden}
 .man iframe,.man>div{position:absolute;inset:0;width:100%;height:100%;border:0}
 .loi{display:grid!important;place-content:center;text-align:center;padding:20px;background:#0a1f1f}.loi[hidden]{display:none!important}.loi a{color:var(--phan)}
 .truc{position:relative;height:58px;margin:18px 14px 0 4px;touch-action:manipulation}
@@ -116,7 +116,7 @@ button:disabled{cursor:default}.o-dung{border-color:var(--dung)!important;backgr
 @media(min-width:900px){.the.rong{max-width:1040px}.co-hinh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,44%);column-gap:26px;align-items:start;align-content:start}.co-hinh>*{grid-column:1}.co-hinh>.hinh{grid-column:2;grid-row:1/span 3;margin:0 auto;width:100%;object-fit:contain}.co-hinh .pa{grid-template-columns:1fr}.co-hinh .hang{grid-template-columns:1fr auto}}
 @media(max-width:1020px){.dau .khung{grid-template-columns:1fr auto;min-height:60px}#tab{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--vien);padding-bottom:env(safe-area-inset-bottom)}#tab button{flex:1;padding:13px 4px;border-bottom:0;font-size:14px;line-height:1.3}#tab button small{display:block;margin:0}#tab button[aria-current]{border-top-color:var(--muc)}body{padding-bottom:78px}
 .luoi{grid-template-columns:1fr;gap:18px}#ds{max-height:none}.pt{grid-template-columns:1fr}.tap{grid-template-columns:1fr}.bang-cau{position:static}.so{grid-template-columns:repeat(auto-fill,minmax(46px,1fr))}}
-@media(max-width:640px){.khung{padding:0 16px}.bang{padding-top:0}.man{margin:0 -16px;border-radius:0}.truc .vach:nth-of-type(odd) i{display:none}.truc .cham{width:26px;height:26px;margin:-13px;font-size:13px}
+@media(max-width:640px){.khung{padding:0 16px}.bang{padding-top:0}.man{width:min(100%,max(240px,calc(72dvh*9/16)));margin-inline:auto;border-radius:10px}.truc .vach:nth-of-type(odd) i{display:none}.truc .cham{width:26px;height:26px;margin:-13px;font-size:13px}
 .ten h1{font-size:15px}#n-chiase{display:none}.phai .phu{max-width:120px}
 .hoi{padding:0;place-items:stretch}.hoi .the{border-radius:0;max-height:none;height:100dvh;max-width:none}.phu-lop{padding:14px}.the .than{padding:18px 16px;flex:1}.the>header,.the>footer{padding:12px 16px}.the>footer button{flex:1}
 .pa{grid-template-columns:1fr}.hang.dai{grid-template-columns:1fr}.ve-phai{grid-template-columns:1fr 1fr;gap:8px}
@@ -147,8 +147,8 @@ button:disabled{cursor:default}.o-dung{border-color:var(--dung)!important;backgr
   <div class="bang" id="bang">
     <div class="khung luoi">
       <div class="cot">
-        <div class="man"><div class="yt-poster" id="yt-poster" aria-hidden="true"><span>▶</span></div><iframe id="yt" title="Video B xuất phát sau 3 giây, bao lâu đuổi kịp A?" src="https://www.youtube-nocookie.com/embed/1bYHX_Rf238?enablejsapi=1&amp;playsinline=1&amp;rel=0&amp;fs=0" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><div class="loi" id="yt-loi" hidden></div></div>
-        <div class="du-phong"><a href="https://www.youtube.com/watch?v=1bYHX_Rf238" target="_blank" rel="noopener">Mở video trên YouTube</a><span id="yt-du-phong">Nếu khung video trắng hoặc trình duyệt chặn nhúng, bấm nút này để xem trực tiếp; các trạm hỏi vẫn bấm mở được bên dưới.</span></div>
+        <div class="man"><div class="yt-poster" id="yt-poster" aria-hidden="true"><span>▶</span></div><iframe id="yt" title="Video B xuất phát sau 3 giây, bao lâu đuổi kịp A?" src="https://www.youtube-nocookie.com/embed/1bYHX_Rf238?enablejsapi=1&amp;playsinline=1&amp;rel=0&amp;fs=0&amp;cc_load_policy=0&amp;iv_load_policy=3&amp;modestbranding=1" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><div class="loi" id="yt-loi" hidden></div></div>
+        <div class="du-phong"><a href="https://www.youtube.com/watch?v=1bYHX_Rf238" target="_blank" rel="noopener">Mở video trên YouTube</a><span id="yt-du-phong">Phụ đề đã tắt mặc định. Nếu tài khoản của em vẫn bật phụ đề, bấm nút CC trên trình phát để tắt. Nếu khung video trắng hoặc trình duyệt chặn nhúng, bấm nút này để xem trực tiếp; các trạm hỏi vẫn bấm mở được bên dưới.</span></div>
         <div class="truc" id="truc"></div>
         <div class="duoi"><span id="tt" role="status"></span><span class="nut-nho"><button id="n-lui">Lùi 10 giây</button><button id="n-to">Phóng to</button></span></div>
       </div>
@@ -220,7 +220,7 @@ window.onYouTubeIframeAPIReady=()=>{P=new YT.Player('yt',{events:{
   onError:e=>loiVideo([101,150].includes(e.data)?'Chủ video đang tắt quyền nhúng video này.':e.data===153?'Trình duyệt không gửi được thông tin trang nhúng (thường gặp khi mở file HTML trực tiếp). Hãy mở bài bằng link web hoặc nút dự phòng.':'YouTube báo lỗi phát video (mã '+e.data+').'),
   onStateChange:e=>{const d=P.getDuration();if(d>30&&Math.abs(d-dai)>1){dai=d;veTruc()}if(e.data===1){if(dangHoi){P.pauseVideo();return}lucTruoc=performance.now()}else luu();veTT(e.data)}}})};
 const cho=setTimeout(()=>{if(!san)loiVideo('Hãy mở bài bằng link web, hoặc bấm nút dưới đây.')},15000);
-{try{const u=new URL(khungYT.src);if(/^https?:$/.test(location.protocol))u.searchParams.set('origin',location.origin);if(S.cuoi>0)u.searchParams.set('start',Math.floor(S.cuoi));khungYT.src=u.toString()}catch(e){}
+{try{const u=new URL(khungYT.src);u.searchParams.set('cc_load_policy','0');u.searchParams.set('iv_load_policy','3');u.searchParams.set('modestbranding','1');u.searchParams.set('rel','0');if(/^https?:$/.test(location.protocol))u.searchParams.set('origin',location.origin);if(S.cuoi>0)u.searchParams.set('start',Math.floor(S.cuoi));khungYT.src=u.toString()}catch(e){}
 const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)}
 setInterval(()=>{if(!san||P.getPlayerState()!==1||dangHoi)return;
   const t=P.getCurrentTime(),n=performance.now(),nhay=t-truoc>(n-lucTruoc)/1000*(P.getPlaybackRate()||1)+3,c=choT();
