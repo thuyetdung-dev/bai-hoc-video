@@ -52,5 +52,95 @@
   "dai": 444,
   "tram": 8,
   "cau": 8
+ },
+ {
+  "ma": "toan12-cong-thuc-nguyen-ham-01",
+  "nhan": "Toán 12, Công thức nguyên hàm",
+  "tieu_de": "Công thức nguyên hàm 1/10: Nền tảng nguyên hàm",
+  "video": "HzyH-Lofg-s",
+  "dai": 124,
+  "tram": 6,
+  "cau": 4
+ },
+ {
+  "ma": "toan12-cong-thuc-nguyen-ham-02",
+  "nhan": "Toán 12, Công thức nguyên hàm",
+  "tieu_de": "Công thức nguyên hàm 2/10: Lũy thừa và căn",
+  "video": "H6FCkKSRbY4",
+  "dai": 149,
+  "tram": 7,
+  "cau": 4
+ },
+ {
+  "ma": "toan12-cong-thuc-nguyen-ham-03",
+  "nhan": "Toán 12, Công thức nguyên hàm",
+  "tieu_de": "Công thức nguyên hàm 3/10: Logarit và hàm mũ",
+  "video": "1AWn5Q33nhQ",
+  "dai": 76,
+  "tram": 3,
+  "cau": 4
+ },
+ {
+  "ma": "toan12-cong-thuc-nguyen-ham-04",
+  "nhan": "Toán 12, Công thức nguyên hàm",
+  "tieu_de": "Công thức nguyên hàm 4/10: Lượng giác cơ bản",
+  "video": "YgeRNjyFsJc",
+  "dai": 78,
+  "tram": 4,
+  "cau": 4
+ },
+ {
+  "ma": "toan12-cong-thuc-nguyen-ham-05",
+  "nhan": "Toán 12, Công thức nguyên hàm",
+  "tieu_de": "Công thức nguyên hàm 5/10: Dạng ax+b: lũy thừa, căn, logarit",
+  "video": "q55dgG6YbtM",
+  "dai": 199,
+  "tram": 8,
+  "cau": 4
+ },
+ {
+  "ma": "toan12-cong-thuc-nguyen-ham-06",
+  "nhan": "Toán 12, Công thức nguyên hàm",
+  "tieu_de": "Công thức nguyên hàm 6/10: Dạng ax+b: mũ và lượng giác",
+  "video": "a6udY2Jgatg",
+  "dai": 136,
+  "tram": 6,
+  "cau": 4
+ },
+ {
+  "ma": "toan12-cong-thuc-nguyen-ham-07",
+  "nhan": "Toán 12, Công thức nguyên hàm",
+  "tieu_de": "Công thức nguyên hàm 7/10: Tính chất tích phân",
+  "video": "Up219j8AuYU",
+  "dai": 121,
+  "tram": 6,
+  "cau": 4
+ },
+ {
+  "ma": "toan12-cong-thuc-nguyen-ham-08",
+  "nhan": "Toán 12, Công thức nguyên hàm",
+  "tieu_de": "Công thức nguyên hàm 8/10: Diện tích hình phẳng",
+  "video": "FHM3m0KsovI",
+  "dai": 64,
+  "tram": 2,
+  "cau": 4
+ },
+ {
+  "ma": "toan12-cong-thuc-nguyen-ham-09",
+  "nhan": "Toán 12, Công thức nguyên hàm",
+  "tieu_de": "Công thức nguyên hàm 9/10: Thể tích",
+  "video": "mD784PaHSYY",
+  "dai": 56,
+  "tram": 2,
+  "cau": 4
+ },
+ {
+  "ma": "toan12-cong-thuc-nguyen-ham-10",
+  "nhan": "Toán 12, Công thức nguyên hàm",
+  "tieu_de": "Công thức nguyên hàm 10/10: Chuyển động, hàm chẵn lẻ",
+  "video": "kWobt159zwY",
+  "dai": 75,
+  "tram": 3,
+  "cau": 4
  }
 ]
