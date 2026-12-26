@@ -34,5 +34,23 @@
   "dai": 985,
   "tram": 9,
   "cau": 10
+ },
+ {
+  "ma": "toan12-nguyen-ham-giang",
+  "nhan": "Toán 12, Nguyên hàm",
+  "tieu_de": "Nguyên hàm: đi ngược đạo hàm",
+  "video": "6HFtNCQiFoQ",
+  "dai": 441,
+  "tram": 8,
+  "cau": 8
+ },
+ {
+  "ma": "toan12-nguyen-ham-giai-8-bai",
+  "nhan": "Toán 12, Nguyên hàm",
+  "tieu_de": "Giải kỹ 8 bài nguyên hàm",
+  "video": "yQumtPKTAAs",
+  "dai": 444,
+  "tram": 8,
+  "cau": 8
  }
 ]
